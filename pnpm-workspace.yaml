@@ -1,0 +1,3 @@
+# esbuild funciona con su binario precompilado; no necesita correr su script.
+allowBuilds:
+  esbuild: false
